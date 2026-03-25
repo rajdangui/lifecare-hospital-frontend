@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.badge-pending   { background: #fff3cd; color: #856404; border: 1px solid #ffc107; }
+.badge-confirmed { background: #d1e7dd; color: #0f5132; border: 1px solid #198754; }
+.badge-completed { background: #cfe2ff; color: #084298; border: 1px solid #0d6efd; }
+.badge-cancelled { background: #f8d7da; color: #842029; border: 1px solid #dc3545; }
+
+.hero-gradient { background-color: #1a6b3c; }
+
+.card-hover:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+
+.slot-available {
+  border: 1px solid #aaa;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+.slot-available:hover {
+  background: #e8f5e9;
+  border-color: #1a6b3c;
+}
+.slot-selected {
+  border: 1px solid #1a6b3c;
+  background: #1a6b3c;
+  color: white;
+}
+.slot-booked {
+  border: 1px solid #ddd;
+  background: #f5f5f5;
+  color: #aaa;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
